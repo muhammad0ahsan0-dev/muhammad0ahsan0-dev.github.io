@@ -7924,3 +7924,35 @@ newtonsmobi.com, 6aa7783282d8f1ca, RESELLER
 seedtag.com, 674f42e4de70100007eeab9d, RESELLER
 smartadserver.com, 5791, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 5791, RESELLER, 060d053dcf45cbf3
+
+# Yandex Ads, extra lines from the updated Yandex file (Dec 14 2026)
+zmaticoo.com, 5135375, RESELLER
+display.io, 156748, RESELLER
+thebrave.io, 1234764, RESELLER, c25b2154543746ac
+media.net, 8CUUQ286L, RESELLER, 818f58666cabc936
+bidease.com, bidease_seller_19, RESELLER
+spinx.biz, 1373698900, RESELLER
+video.unrulymedia.com, 201313863, RESELLER, 98c21ef9a666c68b
+opera.com, pub9166643429696, RESELLER, 55a0c5fd61378de3
+mangomob.net, 5000671969, RESELLER
+start.io, 146282053, RESELLER
+themediagrid.com, FWN84J, RESELLER, 35d5010d7789b49d
+bold-win.com, 1145, RESELLER, 71746737d0bab951
+metup.it, AJxF6R648a9M6CaTvK, RESELLER
+smilewanted.com, 5740, RESELLER
+betweendigital.com, 44727, RESELLER
+rubiconproject.com, 27969, RESELLER, 0bfd66d529a55807
+admanmedia.com, 2411, RESELLER
+yandex.com, 337559395, DIRECT
+lijit.com, 535014, RESELLER, fafdf38b16bf6b2b
+video.unrulymedia.com, 630415254, RESELLER, 98c21ef9a666c68b
+anzu.io, 6968c4bda0340c3bb11175aa, RESELLER
+dauup.com, 34191, RESELLER, 4daba13e2b0dfd92
+yango-ads.com, 337559395, DIRECT
+iion.io, 10115, RESELLER
+blueseasx.com, 203620, RESELLER, 7998eac5087f6110
+dauup.com, 34142, RESELLER, 4daba13e2b0dfd92
+playdigo.com, 1988, RESELLER, 92011346d63d3c30
+lijit.com, 551525, RESELLER, fafdf38b16bf6b2b
+axonix.com, 59143, RESELLER
+bidmachine.io, 200, RESELLER
