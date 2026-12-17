@@ -1,0 +1,27 @@
+# Deletes the logs of older store jobs right away, and the newest job's logs after 5 minutes.
+name: Store logs cleanup
+on:
+  workflow_run:
+    workflows: ['Store check']
+    types: [completed]
+permissions:
+  actions: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      WF: ${{ github.event.workflow_run.workflow_id }}
+      RUN: ${{ github.event.workflow_run.id }}
+    steps:
+      - name: Older logs
+        run: |
+          for id in $(gh api "repos/$GH_REPO/actions/workflows/$WF/runs?status=completed&per_page=20" -q '.workflow_runs[].id'); do
+            if [ "$id" -lt "$RUN" ]; then gh api -X DELETE "repos/$GH_REPO/actions/runs/$id/logs" >/dev/null 2>&1 || true; fi
+          done
+      - name: This job's logs, after 5 minutes
+        run: |
+          sleep 300
+          gh api -X DELETE "repos/$GH_REPO/actions/runs/$RUN/logs"
