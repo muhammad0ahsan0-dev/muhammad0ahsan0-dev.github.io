@@ -7956,3 +7956,9 @@ playdigo.com, 1988, RESELLER, 92011346d63d3c30
 lijit.com, 551525, RESELLER, fafdf38b16bf6b2b
 axonix.com, 59143, RESELLER
 bidmachine.io, 200, RESELLER
+
+# InMobi (exhaustive sellers list from InMobi publisher dashboard, Dec 18 2026)
+inmobi.com, 153100bbe8b8473b99ea2d4256237dc8, DIRECT, 83e75a7ae333ca9d
+nexverse.ai, 24177, RESELLER
+iqzone.com, IQ341, RESELLER
+nativo.com, 2462, RESELLER, 59521ca7cc5e9fee
